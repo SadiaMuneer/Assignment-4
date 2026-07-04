@@ -1,0 +1,259 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#1b2d52;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    width:100%;
+    padding:25px 8%;
+    text-align:center;
+}
+
+.logo h2{
+    font-size:34px;
+    color:#0b2d68;
+    font-weight:700;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    width:85%;
+    margin:20px auto 70px;
+    background:#eef7ff;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    padding:50px;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:350px;
+    border-radius:12px;
+    display:block;
+}
+
+.hero-content{
+    flex:1.5;
+}
+
+.ebook{
+    color:#2b74ff;
+    font-size:18px;
+    font-weight:600;
+}
+
+.hero-content h1{
+    margin:20px 0;
+    font-size:52px;
+    line-height:1.2;
+    color:#082d63;
+}
+
+.hero-content p{
+    color:#555;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.content{
+    width:85%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 450px;
+    gap:70px;
+    padding-bottom:80px;
+}
+
+.left-content h2{
+    font-size:42px;
+    color:#082d63;
+    margin-bottom:25px;
+}
+
+.left-content p{
+    color:#666;
+    line-height:1.9;
+    margin-bottom:30px;
+}
+
+.left-content ul{
+    list-style:none;
+}
+
+.left-content ul li{
+    margin:18px 0;
+    color:#444;
+    font-size:17px;
+}
+
+.left-content i{
+    color:#1b8cff;
+    margin-right:10px;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+.form-box{
+    background:#0b2d68;
+    padding:40px;
+    border-radius:18px;
+}
+
+.form-box h2{
+    color:#fff;
+    text-align:center;
+    margin-bottom:30px;
+    font-size:34px;
+}
+
+.form-box input{
+    width:100%;
+    height:55px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:8px;
+    padding-left:18px;
+    font-size:16px;
+}
+
+.form-box input:focus{
+    outline:none;
+}
+
+.form-box button{
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:40px;
+    background:#18d2c4;
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.form-box button:hover{
+    background:#0fb8ab;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    border-top:1px solid #eee;
+    padding:30px;
+    text-align:center;
+}
+
+footer p{
+    color:#666;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:991px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-image img{
+    margin:auto;
+}
+
+.content{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    width:92%;
+    padding:30px;
+}
+
+.content{
+    width:92%;
+}
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.left-content h2{
+    font-size:34px;
+}
+
+.form-box{
+    padding:30px;
+}
+
+.form-box h2{
+    font-size:28px;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-content h1{
+    font-size:30px;
+}
+
+.hero-content p{
+    font-size:15px;
+}
+
+.left-content h2{
+    font-size:28px;
+}
+
+.form-box{
+    padding:20px;
+}
+
+.form-box h2{
+    font-size:24px;
+}
+
+}
